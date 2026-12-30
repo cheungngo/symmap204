@@ -1,0 +1,2 @@
+molecule,cid,inchikey,mw,xlogp,tpsa,hbd,hba,rotatable_bonds,qed,cns_mpo,b3db_class,logbb,b3db_bbb_prob,pubchem_physchem_opt,safety_margin_10gate,ct_gov_trials,gates_passed_of_10,cleared_all_10_gates,pareto_10gate_status
+Formononetin,5280378,HKQYGTCOTHHOMP-UHFFFAOYSA-N,268.26,2.8,55.8,1,4,2,0.95,6.0,UNMEASURED_B3DB,0.625,0.7773,0.9255,0.9614,4,10,True,CERTAINLY_NONDOMINATED

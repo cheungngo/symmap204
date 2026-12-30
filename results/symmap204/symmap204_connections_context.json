@@ -1,0 +1,350 @@
+{
+  "studies": [
+    {
+      "study_id": "symmap204",
+      "suite": "SymMap",
+      "cohort_wave": "CORE_V1_TO_V10",
+      "title": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204)",
+      "execution_status": "LIVE_COMPLETE",
+      "audit_status": "CERTIFIED",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 100.0,
+      "finding_tier": "A+",
+      "composite_priority_score": 87.8,
+      "bot_miss_count": 0,
+      "conflation_fixed": false,
+      "source_file": "results/SymMap/studies/symmap204.json"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-symmap204-000",
+      "source_study": "symmap204",
+      "source_suite": "SymMap",
+      "subject": "STUDY:symmap204",
+      "predicate": "REPORTS_PRIMARY_FINDING",
+      "object": {
+        "summary": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204) (W11/T21; 6 live GEO cohorts n=630 + 87-compound 10-gate enter-mol v0.9.0 + 5,000-pair pent-firewall + BB2014 R2)",
+        "title": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204)"
+      },
+      "context": {
+        "tissues": [],
+        "datasets": [],
+        "cohorts": [],
+        "methods": [],
+        "diseases": [],
+        "confounder_flag": "PASS",
+        "causal_genetic_flag": "MR_FDR_ONLY",
+        "intervention_flag": "M"
+      },
+      "effect_direction": "DIRECTION_UNSPECIFIED",
+      "evidence_grade": "A+",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 100.0,
+      "composite_priority_score": 87.8,
+      "causal_ceiling": "Observational public-cohort inference",
+      "verification_status": "VERIFIED_GRADER_ARTIFACT",
+      "provenance": {
+        "source_release": "v154.0.0",
+        "source_commit": "2335aff066bd680611dbd6d2483b5f2d009164aa",
+        "source_artifact": "results/SymMap/studies/symmap204.json",
+        "authority_rank": 3
+      }
+    },
+    {
+      "claim_id": "CLM-symmap204-001",
+      "source_study": "symmap204",
+      "source_suite": "SymMap",
+      "subject": "GENE:LMNB1",
+      "predicate": "IMPLICATED_IN_STUDY_FINDING",
+      "object": {
+        "study_id": "symmap204",
+        "summary": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204) (W11/T21; 6 live GEO cohorts n=630 + 87-compound 10-gate enter-mol v0.9.0 + 5,000-pair pent-"
+      },
+      "context": {
+        "tissues": [],
+        "datasets": [],
+        "cohorts": [],
+        "methods": [],
+        "diseases": [],
+        "confounder_flag": "PASS",
+        "causal_genetic_flag": "MR_FDR_ONLY",
+        "intervention_flag": "M"
+      },
+      "effect_direction": "DIRECTION_UNSPECIFIED",
+      "evidence_grade": "A+",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 100.0,
+      "composite_priority_score": 87.8,
+      "causal_ceiling": "Observational public-cohort inference",
+      "verification_status": "VERIFIED_GRADER_ARTIFACT",
+      "provenance": {
+        "source_release": "v154.0.0",
+        "source_commit": "2335aff066bd680611dbd6d2483b5f2d009164aa",
+        "source_artifact": "results/SymMap/studies/symmap204.json",
+        "authority_rank": 3
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV-symmap204",
+      "study_id": "symmap204",
+      "suite": "SymMap",
+      "finding_tier": "A+",
+      "finding_tier_label": "Multi-Omic / Interventional Replicated",
+      "rigor_tier": "S1_GOLD",
+      "rigor_score": 100.0,
+      "composite_priority_score": 87.8,
+      "causal_genetic_flag": "MR_FDR_ONLY",
+      "confounder_flag": "PASS",
+      "intervention_flag": "M",
+      "mechanistic_ceiling": "Observational public-cohort inference",
+      "claim_summary": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204) (W11/T21; 6 live GEO cohorts n=630 + 87-compound 10-gate enter-mol v0.9.0 + 5,000-pair pent-firewall + BB2014 R2)",
+      "source_file": "results/SymMap/studies/symmap204.json"
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "GENE:LMNB1",
+      "entity_type": "GENE",
+      "canonical_name": "LMNB1",
+      "reference_version": "ENTER-ONTOLOGY-2026.1 (HGNC/Ensembl GRCh38/MONDO/UBERON/ChEBI)",
+      "quarantined": false,
+      "aliases": [
+        "LMNB1"
+      ],
+      "study_count": 58,
+      "suite_count": 14,
+      "studies": [
+        "ASD054",
+        "jBJCancer043",
+        "jGeroSci061",
+        "jMolPSY081",
+        "jTranslPSY051",
+        "jTranslPSY454",
+        "jnpjAging012",
+        "jnpjAging017",
+        "jnpjAging301",
+        "jnpjAging406",
+        "jnpjPONCO129",
+        "jnpjSCHZ048",
+        "jnpjSCHZ156",
+        "jnpjSCHZ167",
+        "jnpjSCHZ248",
+        "jnpjSCHZ282",
+        "jnpjSCHZ287",
+        "pttChiMed046",
+        "pttChiMed119",
+        "pttChiMed142",
+        "pttChiMed199",
+        "rAging010",
+        "rAging032",
+        "rAging076",
+        "rAging104",
+        "rAging211",
+        "rAging414",
+        "rChiMed006",
+        "rChiMed007",
+        "rChiMed098",
+        "rChiMed118",
+        "rChiMed137",
+        "rChiMed205",
+        "rChiMed222",
+        "rChiMed326",
+        "rChiMed331",
+        "rChiMed358",
+        "rSup013",
+        "rTCM078",
+        "rTCM083",
+        "rTCM109",
+        "rTCM201",
+        "rTCM217",
+        "rTCM226",
+        "rTCM238",
+        "rTCM269",
+        "rTCM304",
+        "rTCM332",
+        "rTCM362",
+        "symmap024",
+        "symmap079",
+        "symmap133",
+        "symmap180",
+        "symmap204",
+        "symmap231",
+        "symmap235",
+        "symmap416",
+        "symmap417"
+      ],
+      "suites": [
+        "ASD",
+        "SymMap",
+        "jBJCancer",
+        "jGeroSci",
+        "jMolPSY",
+        "jTranslPSY",
+        "jnpjAging",
+        "jnpjPONCO",
+        "jnpjSCHZ",
+        "pttChiMed",
+        "rAging",
+        "rChiMed",
+        "rSup",
+        "rTCM"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "STUDY:symmap204",
+      "target": "SUITE:SymMap",
+      "rel_type": "PART_OF",
+      "sign": "NEUTRAL",
+      "provenance_study": "symmap204"
+    },
+    {
+      "source": "STUDY:symmap204",
+      "target": "GENE:LMNB1",
+      "rel_type": "ASSOCIATED_WITH",
+      "sign": "POSITIVE",
+      "finding_tier": "A+",
+      "provenance_study": "symmap204"
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "HYP-EC-0045",
+      "title": "Investigate predicted unexplored link: Predicted unexplored bridge: LMNB1 <-> TXNDC16 (Adamic-Adar=3.02)",
+      "status": "PROPOSED",
+      "origin": {
+        "source_id": "CONN-00750",
+        "source_type": "CONN"
+      },
+      "supporting_evidence": [
+        "108JvN",
+        "ASD045",
+        "ASD054",
+        "ATLAS_V9",
+        "CONN03CvA",
+        "CONN03CvB",
+        "CONN03CvC",
+        "CONN03CvD",
+        "CONN03CvE",
+        "CONN07AvQ"
+      ],
+      "alternative_explanations": [
+        "Graph topology artifact driven by high-degree study hubs",
+        "Entities co-occur via shared disease umbrella without direct molecular interaction"
+      ],
+      "falsification_criteria": [
+        "Direct genetic/transcriptomic test in independent cohort yields null association (FDR > 0.20)",
+        "Negative-control permutation shows link score within null expectation"
+      ],
+      "causal_status": "L0_HYPOTHESIS_ONLY",
+      "evidence_tier": "K4_SPECULATIVE_EXPLORATORY",
+      "priority_score": 82.3,
+      "review_status": "UNREVIEWED_AUTO_GENERATED"
+    }
+  ],
+  "insights": [
+    {
+      "insight_id": "BRIDGE-004",
+      "title": "Glutamatergic Excitotoxicity, ER Ca2+ Homeostasis, and Synaptic Resilience",
+      "category": "MECHANISTIC_SYNTHESIS",
+      "summary": "Links ER calcium buffering and glutamatergic signaling across schizophrenia, spatial neurogenomics, and ALS/FTLD vulnerability models.",
+      "supporting_claims": [
+        "CLM-083DvG-000",
+        "CLM-083DvG-001",
+        "CLM-082AvF-000",
+        "CLM-074DvF-000",
+        "CLM-084CvC-000",
+        "CLM-084CvH-000",
+        "CLM-084CvM-000",
+        "CLM-084CvM-001",
+        "CLM-084CvS-000",
+        "CLM-011CvS-000",
+        "CLM-091JvF-000",
+        "CLM-091JvG-000",
+        "CLM-091LvG-000",
+        "CLM-091KvI-000",
+        "CLM-091KvO-000",
+        "CLM-102BvC-000",
+        "CLM-102CvG-000",
+        "CLM-084DvG-000",
+        "CLM-084DvP-000",
+        "CLM-084DvT-000",
+        "CLM-084DvT-001",
+        "CLM-084DvAB-000",
+        "CLM-084DvAJ-000",
+        "CLM-084DvAM-000",
+        "CLM-011DvQ-000",
+        "CLM-011DvS-000",
+        "CLM-011DvAF-000",
+        "CLM-011EvK-000",
+        "CLM-011EvAT-000",
+        "CLM-011EvAU-000"
+      ],
+      "supporting_studies": [
+        "011CvS",
+        "011DvAF",
+        "011DvQ",
+        "011DvS",
+        "011EvAT",
+        "011EvAU",
+        "011EvAZ",
+        "011EvK",
+        "074DvF",
+        "082AvF",
+        "083DvG",
+        "084CvC",
+        "084CvH",
+        "084CvM",
+        "084CvS",
+        "084DvAB",
+        "084DvAJ",
+        "084DvAM",
+        "084DvG",
+        "084DvP",
+        "084DvT",
+        "084EvAD",
+        "084EvP",
+        "091JvF",
+        "091JvG",
+        "091KvI",
+        "091KvO",
+        "091LvG",
+        "102BvC",
+        "102CvG"
+      ],
+      "contradictory_findings": [
+        "TENS-0068",
+        "TENS-0072",
+        "TENS-0092",
+        "TENS-0104",
+        "TENS-0110",
+        "TENS-0119",
+        "TENS-0133",
+        "TENS-0137",
+        "TENS-0156"
+      ],
+      "alternative_explanations": [
+        "Antipsychotic or neuroactive medication effects on synaptic gene expression",
+        "Neuronal loss confounding bulk-tissue synaptic transcripts"
+      ],
+      "missing_evidence": [
+        "Independent multi-ancestry replication cohort not yet verified across all matched suites"
+      ],
+      "evidence_tier": "K1_CANONICAL_CONVERGENT",
+      "priority_score": 98.0,
+      "causal_ceiling": "L2_OBSERVATIONAL_ASSOCIATION",
+      "review_status": "AUTO_SYNTHESIZED_NEEDS_REVIEW",
+      "revisions": [
+        {
+          "version": "1.0.0",
+          "timestamp_utc": "2026-12-29T14:29:34Z",
+          "note": "Grounded against 2400 live studies across 133 suites"
+        }
+      ]
+    }
+  ]
+}

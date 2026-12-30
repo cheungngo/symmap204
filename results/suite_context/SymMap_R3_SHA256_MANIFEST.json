@@ -1,0 +1,185 @@
+{
+  "merkle_root": "9d4c7693d5205acdf8e8ee19de07881c354acbc2b97d4837f8aaab94f9d1ed20",
+  "files": [
+    {
+      "file": "data/public/GSE19804_series_matrix.txt.gz",
+      "bytes": 21530998,
+      "sha256": "e96b0974243acd941824aeae9db13cbfc30663b45cbd9342bb14dad0d1372e91"
+    },
+    {
+      "file": "data/public/GSE32924_series_matrix.txt.gz",
+      "bytes": 6033264,
+      "sha256": "3ef0577e77dc5942247238c6d460aa26a00a1504f6ca6a342429e52061871166"
+    },
+    {
+      "file": "data/public/GSE53987_series_matrix.txt.gz",
+      "bytes": 27870898,
+      "sha256": "b49ad3a6d6a868fa808b595d904f055c613e6f8866a053df4f7775cdcf5d1a32"
+    },
+    {
+      "file": "data/public/Human.MitoCarta3.0.xls",
+      "bytes": 10179584,
+      "sha256": "e6ada0ae8dcd5447a5efb6f77c69a1c10b1ffa66521540a1e81b92c61e5505f2"
+    },
+    {
+      "file": "data/public/chembl_phytochemicals.json",
+      "bytes": 5714,
+      "sha256": "c21de0a089870ca3df01907e768afdad7d810b5d8001cb3e9448b444d95665cb"
+    },
+    {
+      "file": "data/public/clinicaltrials_v2_symmap.json",
+      "bytes": 3105,
+      "sha256": "0b952dc9eae1d4f6b2b82c20a0017ee52ef48fc4bd0b8e9f7c0935b1d97eb3b5"
+    },
+    {
+      "file": "data/public/ensembl_ec_genes.json",
+      "bytes": 37966,
+      "sha256": "81554386f339af1757b91529ea47ff2aebb444b176852fbafe3218a02ce4af1d"
+    },
+    {
+      "file": "data/public/gtex_v8_eqtls.json",
+      "bytes": 1835513,
+      "sha256": "2070e8a1dd442ce4efad2835e578989d729d9cbc3863f4ca402a31e96c90c60e"
+    },
+    {
+      "file": "data/public/gtex_v8_median_tpm.json",
+      "bytes": 535915,
+      "sha256": "73b8cb58dd07a292bf222e0e04f0425a3f90803e876539bfb4e226237a32b7cb"
+    },
+    {
+      "file": "data/public/gtex_v8_sqtls.json",
+      "bytes": 402346,
+      "sha256": "771f42a1312e6cd17ad2d60a62279791e34130a1d2d6e8f893c2a61bdbd03226"
+    },
+    {
+      "file": "data/public/openfda_faers_symmap.json",
+      "bytes": 6656,
+      "sha256": "12599a67bf091d9fc87505d0126f2df5b3a288021e7a18e28999303a47940556"
+    },
+    {
+      "file": "data/public/opentargets_ec_genes.json",
+      "bytes": 267449,
+      "sha256": "33c26f0b71a93632aff2846df5bcad0ed8751745d35aa8e65d512469ea5591d3"
+    },
+    {
+      "file": "data/public/pubchem_quad_phytochemicals.json",
+      "bytes": 12198,
+      "sha256": "1e1d31f2b9398f0b0115a37e41e4819efe43774ea871f369cfb424b309091813"
+    },
+    {
+      "file": "data/public/string_v12_ppi.json",
+      "bytes": 65165,
+      "sha256": "cc2e5b850ab569678751b2bcdca676ac787a85d27df6f2dfa72f2ccca65f05a2"
+    },
+    {
+      "file": "data/symmap/SMDE_v1.xlsx",
+      "bytes": 425514,
+      "sha256": "c86e947fb93ff18f9479349ebff74852e352be4cbddaf01533493841384e31b8"
+    },
+    {
+      "file": "data/symmap/SMDE_v2.xlsx",
+      "bytes": 2255321,
+      "sha256": "05545f8cecbafe8734bce804bd062791fcf72e9c17bce52e7d75137e264dbe4f"
+    },
+    {
+      "file": "data/symmap/SMHB_v1.xlsx",
+      "bytes": 74079,
+      "sha256": "47f64bd1e067ea5fa621660a8072eb444330cd7cd9b3bd5b153ad27eac06afcd"
+    },
+    {
+      "file": "data/symmap/SMHB_v2.xlsx",
+      "bytes": 99614,
+      "sha256": "aafa7a2dca0298eca73ae3add133110ff9f114f23480aae204b94e95800c0288"
+    },
+    {
+      "file": "data/symmap/SMIT_v2.xlsx",
+      "bytes": 1889366,
+      "sha256": "2cadefea5a598d6d7ae39360a8f5ac9bbbcc4f9e62d8f9546a4eab8679b31dbf"
+    },
+    {
+      "file": "data/symmap/SMMS_v1.xlsx",
+      "bytes": 114695,
+      "sha256": "911643eba6648a4710ae56fcb2cd70282ce9a59f74c79431acc8b3e795723d31"
+    },
+    {
+      "file": "data/symmap/SMMS_v2.xlsx",
+      "bytes": 262393,
+      "sha256": "c83d52386f7f723ac252d4d5adc71c0f64587ea3ffc3d0b7ab87ef3e6e5d37c9"
+    },
+    {
+      "file": "data/symmap/SMSY_v2.xlsx",
+      "bytes": 31666,
+      "sha256": "6d91b4bfae9752f42cb51d1c049f204ce61b7349c77dd0c2673b97519e25d9a2"
+    },
+    {
+      "file": "data/symmap/SMTS_v1.xlsx",
+      "bytes": 178541,
+      "sha256": "c3e52d20f1707eac57e474c77faef9734c011b13da798dca9fb77a574c7cef3f"
+    },
+    {
+      "file": "data/symmap/SMTS_v2.xlsx",
+      "bytes": 225683,
+      "sha256": "cb548f0ff63aba55a371ee644fb967f9810567bbd9602366354f6a461dd0c9ff"
+    },
+    {
+      "file": "data/symmap/SMTT_v1.xlsx",
+      "bytes": 625724,
+      "sha256": "7df81f3f85c80f40c550ee71801482cff302e79b4c11ad387a0d9a6ad4b2eaa9"
+    },
+    {
+      "file": "data/symmap/SMTT_v2.xlsx",
+      "bytes": 1677922,
+      "sha256": "9a1c03b22c3ea09fc417206e43e44a378f72e975805d66fcfabd72e38e3895f8"
+    },
+    {
+      "file": "symmap_r2/data/chembl_r2_activities.json",
+      "bytes": 407558,
+      "sha256": "c8bdb2bbc2f94b4c4a1fd0f9400c801aae8e6b2768a071c655411b09ea87fc35"
+    },
+    {
+      "file": "symmap_r2/data/ebi_gwas_r2_genes.json",
+      "bytes": 2770,
+      "sha256": "d4081c5cc8191af8644c43a1838f716eb3707a2dfd5985b50083775335317cf0"
+    },
+    {
+      "file": "symmap_r2/data/openfda_faers_r2_cgr_symmap.json",
+      "bytes": 7712,
+      "sha256": "652d380ed552b95d9f41540477399a817aa726282561dd2a07e7e94a7f780815"
+    },
+    {
+      "file": "symmap_r2/data/opentargets_r2_30genes.json",
+      "bytes": 6571,
+      "sha256": "a2aa2e123368804dd0ff7b64159671cb3f600ab85a2f7893ea97df9df7d22a9c"
+    },
+    {
+      "file": "symmap_r2/data/pubchem_r2_expanded_phytochemicals.json",
+      "bytes": 10168,
+      "sha256": "1fd1d0a5ac7d0304c0f373310cc058ab7dc849df72997ac758aed5881d8ba9af"
+    },
+    {
+      "file": "symmap_r2/data/rcsb_pdb_r2_counts.json",
+      "bytes": 1344,
+      "sha256": "d691319b4fe7b6fd5aeb2a0709f69c63e98f95777768cd6544b768c16d1e1a77"
+    },
+    {
+      "file": "symmap_r3/data/openfda_faers_r3_comparators.json",
+      "bytes": 5847,
+      "sha256": "309b4c83fcad6b91df76e3ee92f506aadc3d19f06e5102b96b87512f059bef7b"
+    },
+    {
+      "file": "symmap_r3/data/pubchem_r3_bioisosteres_bioassay.json",
+      "bytes": 12103,
+      "sha256": "a92a65fd992d4ed8ccc3e15c24bccd7c81d9302290fdf036a2c0a08a2780ce91"
+    },
+    {
+      "file": "symmap_r3/data/reactome_r3_30genes.json",
+      "bytes": 7460,
+      "sha256": "89ea06dcb7e216efabc7c9a510bd867bc2128b33c2fe89830ffb5022a223a9da"
+    },
+    {
+      "file": "symmap_r3/data/uniprot_r3_30genes.json",
+      "bytes": 9067,
+      "sha256": "30202560771253e9f9110ce00fbf724524133c270d9acc97b515605b99b5e4e9"
+    }
+  ]
+}

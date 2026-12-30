@@ -1,0 +1,72 @@
+{
+  "suite": "SymMap_R3",
+  "version": "1.0.0",
+  "upstream_anchor": "cheungngo/enter-conjectures v146.0.0 + cgr-v2.grok.me + SymMap_R1 + SymMap_R2",
+  "governance": "ENTER-SIS 4.4 + ENTER-KIS 2.0 + ENTER-MOL-Lambda6 (SEP-001..100)",
+  "bar_increment": 0,
+  "packages_executed": {
+    "enter_core": "2.1.0",
+    "cgr_enter": "8.1.0",
+    "enter_cell": "0.1.0",
+    "enter_coloc": "3.1.0",
+    "enter_fmap": "0.1.0",
+    "enter_ldsc": "3.0.0",
+    "enter_magma": "3.0.0",
+    "enter_mr": "1.0.0",
+    "enter_prs": "0.1.0",
+    "enter_spatial": "0.1.0",
+    "enter_twas": "3.1.0",
+    "enter_mol": "0.9.0 (ENTER-MOL-Lambda6 native Python execution)"
+  },
+  "r3_total_studies": 100,
+  "r3_s1_gold_count": 100,
+  "r3_tier_counts": {
+    "Tier A+": 85,
+    "Tier A": 3,
+    "Tier D": 12
+  },
+  "r3_bh_fdr_lt_005": 88,
+  "unified_total_studies": 300,
+  "unified_s1_gold_count": 300,
+  "sealed_public_files_count": 36,
+  "merkle_sha256_root": "9d4c7693d5205acdf8e8ee19de07881c354acbc2b97d4837f8aaab94f9d1ed20",
+  "r3_live_biological_audits": {
+    "uniprot_reviewed_targets": 30,
+    "reactome_mapped_targets": 25,
+    "reactome_total_memberships": 232,
+    "faers_r3_active_comparators": 12
+  },
+  "enter_mol_v090_r3_audits": {
+    "pareto_87_evaluated": 87,
+    "pareto_87_optimal_count": 1,
+    "pareto_87_optimal_names": [
+      "Formononetin"
+    ],
+    "pareto_87_safety_flagged": 21,
+    "pubchem_bioassay_rows_audited": 7594,
+    "sie_2_1_n_bioisosteres": 30,
+    "mrd_bioisostere_deficit": 0.0
+  },
+  "unified_300_cv_calibration": {
+    "loto_cv_30_track": {
+      "auroc": 0.4912,
+      "brier": 0.10679,
+      "conformal_q90": 0.8579,
+      "oof_coverage": 0.9,
+      "enter_mol_conformal_coverage": 0.9
+    },
+    "lowo_cv_15_wave": {
+      "auroc": 0.4486,
+      "brier": 0.10801,
+      "conformal_q90": 0.8585,
+      "oof_coverage": 0.9,
+      "enter_mol_conformal_coverage": 0.9
+    }
+  },
+  "kg_audit": {
+    "sqlite_tables": 12,
+    "link19_precision_at_5": 1.0,
+    "link19_precision_at_10": 1.0
+  },
+  "elapsed_seconds": 3.43
+}

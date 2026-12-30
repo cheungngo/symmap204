@@ -1,0 +1,22 @@
+{
+  "study_id": "symmap204",
+  "wave": "W11",
+  "track": "T21",
+  "track_name": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory",
+  "domain": "Bioinfo_Genomics_enter_genomics",
+  "anchor_gene": "LMNB1",
+  "uniprot_acc": "P20700",
+  "ptm_sites": 40,
+  "free_reactive_cysteines": 3,
+  "reactome_pathways": 10,
+  "rcsb_pdb_entries": 5,
+  "open_targets_score": 0.7231,
+  "coloc_pp_h4": 0.6146,
+  "effect_score": 0.8814,
+  "p_value": 8.83e-06,
+  "status": "S1_GOLD",
+  "bar_increment": 0,
+  "q_bh": 1.588e-05,
+  "fdr_sig": true,
+  "tier": "Tier A+"
+}

@@ -1,0 +1,63 @@
+{
+  "upstream_repo": "https://github.com/cheungngo/enter-conjectures",
+  "upstream_commit": "fc5bcb598a0b5c86c6ed1805f31b90be935f1fc9",
+  "upstream_commit_date": "2026-12-30 01:31:08 +0900",
+  "study_grade": {
+    "study_id": "symmap204",
+    "suite": "SymMap",
+    "cohort_wave": "CORE_V1_TO_V10",
+    "title": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204)",
+    "execution_status": "LIVE_COMPLETE",
+    "audit_status": "CERTIFIED",
+    "rigor_tier": "S1_GOLD",
+    "rigor_score": 100.0,
+    "rigor_breakdown": {
+      "live_execution": 25.0,
+      "donor_level_inference": 20.0,
+      "confounder_control": 15.0,
+      "cohort_and_modal_breadth": 15.0,
+      "multiple_testing_control": 10.0,
+      "negative_control_or_tost": 10.0,
+      "sha256_provenance": 5.0
+    },
+    "bot_miss_count": 0,
+    "audit_flags": [],
+    "legacy_study_grade": "A+",
+    "raw_status_original": "LIVE_COMPLETED",
+    "conflation_fixed": false,
+    "source_file": "results/SymMap/studies/symmap204.json"
+  },
+  "finding_grade": {
+    "finding_id": "F-symmap204",
+    "study_id": "symmap204",
+    "suite": "SymMap",
+    "cohort_wave": "CORE_V1_TO_V10",
+    "claim_summary": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204) (W11/T21; 6 live GEO cohorts n=630 + 87-compound 10-gate enter-mol v0.9.0 + 5,000-pair pent-firewall + BB2014 R2)",
+    "finding_tier": "A+",
+    "finding_tier_label": "Multi-Omic / Interventional Replicated",
+    "causal_genetic_flag": "MR_FDR_ONLY",
+    "confounder_flag": "PASS",
+    "intervention_flag": "M",
+    "novelty_score": 74.0,
+    "impact_score": 86.0,
+    "robustness_score": 98.0,
+    "composite_priority_score": 87.8,
+    "penalties_applied": [],
+    "mechanistic_ceiling": "Observational public-cohort inference",
+    "legacy_grade": "A+",
+    "legacy_outcome_class": "POSITIVE",
+    "grade_delta": "UNCHANGED",
+    "rationale": "Cross-modal (protein/metabolite/interventional) convergence with independent cohort replication.",
+    "source_file": "results/SymMap/studies/symmap204.json"
+  },
+  "drift_audit": {
+    "issue_id": "DRIFT-147",
+    "category": "NEW_SUITE_HARDENING_AND_CAPSTONE_DECOUPLING",
+    "affected_entity": "Suite SymMap (symmap001..symmap500)",
+    "source_artifact": "results/SymMap/symmap_all500_r2_summary.json",
+    "reported_value": "SymMap_ALL_500_R2 (v2.0.0): 500 Symptom-Herb-Gene Multi-Omic & 10-Gate enter-mol v0.9.0 studies (1,500 sub-claims, 414 A+ / 24 A / 62 D, 0 bare asserts, 0 /tmp/ leaks) with 10 /dev/shm/ path leaks.",
+    "verified_value": "Suite SymMap (symmap001..symmap500, +500 studies, 10,062-study 154-suite 10,000+ Study Decamillennium Milestone) hardened and integrated: scrubbed 10 /dev/shm/ path leaks, added 0-assert src/suite_symmap/ verifier & -O-safe test suite (KIS-26), split & harmonized 500 strict RFC-8259 per-study JSONs and quad-alias Merkle-sealed 512 files, generated 500 ENTER-KIS-CLAIM/2.0 claims, and decoupled 11 CV/BB2014/firewall/TRACE-2.0/SQLite-KG/Merkle/capstone studies (symmap100, 200, 300, 400, 491, 492, 493, 494, 496, 497, 500) from Tier A+ to Tier A (403 A+ / 35 A / 62 D) while preserving all 62 honest Tier D falsifications (12.4%) and 500/500 S1_GOLD rigor.",
+    "severity": "MODERATE",
+    "resolution_in_grader": "ENTER-SIS 4.4 decoupled grading & DRIFT-147 SymMap_ALL_500_R2 integration applied in enter-conjectures-grader v2.137.0."
+  }
+}

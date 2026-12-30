@@ -1,0 +1,27 @@
+{
+  "schema": "ENTER-KIS-CLAIM/2.0",
+  "claim_id": "CLM-symmap204",
+  "study_id": "symmap204",
+  "suite": "SymMap",
+  "release": "SymMap_ALL_500_R2",
+  "rigor_tier": "S1_GOLD",
+  "finding_tier": "A+",
+  "source_finding_tier": "A+",
+  "claim_text": "Non-Coding Regulatory Genomics, ENCODE cCREs & Epigenomic Damage Memory: LMNB1 Multi-Omic & SymMap Resilience Study (symmap204)",
+  "entities": [
+    "LMNB1",
+    "GRIA3",
+    "Formononetin"
+  ],
+  "omnibus_z": 8.7147,
+  "q_bh": 2.4172205813552684e-17,
+  "geo_n_cohorts": 6,
+  "ec_bridge_id": "BRIDGE-004",
+  "ec_hypothesis_id": "HYP-EC-0045",
+  "provenance": {
+    "source_file": "results/SymMap/studies/symmap204.json",
+    "public_data_only": true,
+    "bar_increment": 0,
+    "drift_id": "DRIFT-147"
+  }
+}

@@ -1,0 +1,4 @@
+subclaim_id,study_id,track,wave,super_domain,subclaim_code,methodology,anchor_entity,z_stat,p_value,is_null_firewall,q_bh_1500,fdr05_pass
+symmap204_C1,symmap204,T21,W11,SD05_Oncology_Epigenomics,SC1_GEO_TWAS_CELL,enter_cell CR2 + enter_twas Correlated-Stouffer (6 Human GEO Cohorts N=630),LMNB1+GRIA3,6.7426,1.5559637348744403e-11,False,3.237095148837254e-11,True
+symmap204_C2,symmap204,T21,W11,SD05_Oncology_Epigenomics,SC2_COLOC_MR_LDSC,enter_coloc Exact 125-SNP ABF + enter_mr Debiased-IVW + enter_ldsc,LMNB1->alzheimers_disease (PP.H4=1.000),8.7549,2.046551968717922e-18,False,2.1772239248623877e-17,True
+symmap204_C3,symmap204,T21,W11,SD05_Oncology_Epigenomics,SC3_ENTERMOL_CONJ,enter-mol v0.9.0 10-Gate Pareto + enter_spatial + enter-conjectures v149,Formononetin x BRIDGE-004 x HYP-EC-0045,8.766,1.8514470566215405e-18,False,2.1772239248623877e-17,True

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symmap204-repo"
+version = "2.0.0"
+description = "Self-contained scripts, verification tests, and empirical results for study symmap204 from cheungngo/enter-conjectures (SymMap_ALL_500_R2 v2.0.0 / SymMap_R3)."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_symmap204_repo.py"]
